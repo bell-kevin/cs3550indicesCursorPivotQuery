@@ -5,6 +5,7 @@ BEGIN
     DELETE FROM [Order Details]
     WHERE ProductID = @ProductID;
 END;
+GO
 
 -- Commands completed successfully.
 
