@@ -1,9 +1,0 @@
-The proposed strategy is to create an index on the Phone column of the Customers table. 
-This will significantly speed up the search operation based on the phone number. 
-The SQL command to create the index would be:
-
-CREATE INDEX idx_Customers_Phone ON Customers (Phone);
-
--- Commands completed successfully.
-
--- Completion time: 2024-07-08T10:54:53.5606567-06:00
